@@ -11,4 +11,3 @@ The transactions are validated by a distributed network of nodes. The data of th
 Digital wallets are identified by a 256-bit address. The currency is sent to the wallet whose address corresponds to the determined address inside the transaction data.
 
 The transaction history is publically available to everyone. The integrity of the chain is ensured as long as the collective processing power of the legitimate nodes in the network is greater than the processing power of the malicious nodes.
-
