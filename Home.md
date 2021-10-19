@@ -1,11 +1,14 @@
 # Luna
 
-A blockchain implementation with it's own cryptocurrency and a fully developed API
+A blockchain implementation with its own cryptocurrency and a fully developed API
 
 ## Abstract
 
-Luna is an alternative to conventional eletronic payment methods, offering a decentralized and anonymous solution for carrying out transactions over the internet.
+Luna is an alternative to conventional electronic payment methods, offering a decentralized and anonymous solution for carrying out transactions over the internet.
 
-The transactions are validated by a distributed network of nodes. The data of the transactions are grouped inside blocks. The blocks are then mined by the nodes in the network and added to a chain of blocks containig the history of all the transactions that have taken place since the first transaction. Every block has a reference to the previous block in it's composition, therefore creating a chain of references.
+The transactions are validated by a distributed network of nodes. The data of the transactions are grouped inside blocks. The blocks are then mined by the nodes in the network and added to a chain of blocks containing the history of all the transactions that have taken place since the first transaction. Every block has a reference to the previous block in its composition, therefore creating a chain of references.
 
-Digital wallets are identified by a 256 bit address. The currency is sent to the wallet whose address corresponds to the determined address inside the transaction data.
+Digital wallets are identified by a 256-bit address. The currency is sent to the wallet whose address corresponds to the determined address inside the transaction data.
+
+The transaction history is publically available to everyone. The integrity of the chain is ensured as long as the collective processing power of the legitimate nodes in the network is greater than the processing power of the malicious nodes.
+
