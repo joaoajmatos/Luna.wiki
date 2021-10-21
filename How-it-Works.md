@@ -20,3 +20,7 @@ The blockchain is protected by the SHA-256 algorithm, the same level of security
 In other words, cryptography in blockchains is used to sign the data with a __unique, unbreakable identifier__ that other network participants can verify using the same cryptographic algorithm.
 
 The blockchain also builds security by consensus. For it to be hacked, someone would need to take over 51% of Luna mining capabilities, which would be incredibly unlikely. 
+
+## Does Luna use encryption?
+
+No. Luna does not use encryption. It's called a cryptocurrency because its digital signature algorithm uses the same mathematical techniques used for a type of encryption based on elliptic curves. Luna uses the Elliptic Curve Digital Signature Algorithm (ECDSA) with the elliptic curve secp256k1, not encryption.
