@@ -10,4 +10,13 @@ Digital wallets are identified by a 256-bit address. The currency is sent to the
 The transaction history is publically available to everyone. The integrity of the chain is ensured as long as the collective processing power of the legitimate nodes in the network is greater than the processing power of the malicious nodes.
 
 ## But, what exactly is the blockchain?
+
 Blockchain is a distributed ledger that uses hash functions to provide a unique fingerprint of every transaction, recording and authenticating them. When each transaction is signed and verified as unique, it's sent to join a "block" of other transactions and becomes impossible to modify. These blocks together form the blockchain.
+
+### How secure is the blockchain?
+
+The blockchain is protected by the SHA-256 algorithm, the same level of security that banks, the military, and virtual private networks (VPNs) use to encrypt their systems. But unlike encryption, which can be decrypted, SHA hash functions provide a unique fingerprint for each transaction that cannot be reconstructed.
+
+In other words, cryptography in blockchains is used to sign the data with a __unique, unbreakable identifier__ that other network participants can verify using the same cryptographic algorithm.
+
+The blockchain also builds security by consensus. For it to be hacked, someone would need to take over 51% of Luna mining capabilities, which would be incredibly unlikely. 
