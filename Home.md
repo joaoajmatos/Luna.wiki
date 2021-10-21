@@ -38,7 +38,7 @@ It also means that trying to hack into one of the servers is pointless. There is
 
 Beeing public and decentralized means very little if you have to be allowed in by some authority. __With no regulatory body, Luna is open to everyone.__ Its lack of permissions keep Luna open and fair for everyone.
 
-## Basic Working
+## Basic Functioning
 
 Luna is an alternative to conventional electronic payment methods, offering a decentralized and anonymous solution for carrying out transactions over the internet.
 
