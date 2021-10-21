@@ -1,0 +1,13 @@
+# But how does it all work?
+
+## Basic Functioning
+Luna is an alternative to conventional electronic payment methods, offering a decentralized and anonymous solution for carrying out transactions over the internet.
+
+The transactions are validated by a distributed network of nodes. The data of the transactions are grouped inside blocks. The blocks are then mined by the nodes in the network and added to a chain of blocks containing the history of all the transactions that have taken place since the first transaction. Every block has a reference to the previous block in its composition, therefore creating a chain of references.
+
+Digital wallets are identified by a 256-bit address. The currency is sent to the wallet whose address corresponds to the determined address inside the transaction data.
+
+The transaction history is publically available to everyone. The integrity of the chain is ensured as long as the collective processing power of the legitimate nodes in the network is greater than the processing power of the malicious nodes.
+
+## But, what exactly is the blockchain?
+Blockchain is a distributed ledger that uses hash functions to provide a unique fingerprint of every transaction, recording and authenticating them. When each transaction is signed and verified as unique, it's sent to join a "block" of other transactions and becomes impossible to modify. These blocks together form the blockchain.
