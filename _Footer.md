@@ -1,2 +1,1 @@
-##
-Luna (v0.8-Alpha)
+## Luna (v0.8-Alpha)
