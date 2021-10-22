@@ -23,4 +23,4 @@ The blockchain also builds security by consensus. For it to be hacked, someone w
 
 ## Does Luna use encryption?
 
-No. Luna does not use encryption. It's called a cryptocurrency because its digital signature algorithm uses the same mathematical techniques used for a type of encryption based on elliptic curves. Luna uses the Elliptic Curve Digital Signature Algorithm (ECDSA) with the elliptic curve secp256k1, not encryption.
+No. Luna does not use encryption. It's called a cryptocurrency because its digital signature algorithm uses the same mathematical techniques used for a type of encryption based on elliptic curves. Luna uses the Elliptic Curve Digital Signature Algorithm ([ECDSA](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm)) with the elliptic curve secp256k1, not encryption. The implementation can be found [here](https://github.com/JoaoAJMatos/Luna/blob/main/util/index.js).
